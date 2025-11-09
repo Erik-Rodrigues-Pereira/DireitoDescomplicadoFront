@@ -1,0 +1,598 @@
+<!doctype html>
+<html lang="pt">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>DIREITO DESCOMPLICADO</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+
+    <style>
+        body {
+            font-family: system-ui, -apple-system, "Segoe UI", Roboto, Arial, "Helvetica Neue", sans-serif;
+        }
+
+        .navbar {
+            letter-spacing: .2px;
+        }
+
+        .navbar-brand {
+            font-weight: 600;
+            font-size: 1rem;
+            text-transform: uppercase;
+        }
+
+        .hero-title {
+            font-weight: 500;
+            letter-spacing: .06em;
+            font-size: clamp(1.8rem, 3.5vw + .5rem, 3.2rem);
+            text-align: center;
+            margin-top: 4.5rem;
+            margin-bottom: .75rem;
+        }
+
+        .login-banner {
+            background: #e8f6e8;
+            color: #516b55;
+            border: 1px solid #d5edd5;
+            border-radius: .25rem;
+            text-align: center;
+            padding: .85rem;
+            margin: 0 auto 2rem auto;
+            max-width: 950px;
+            font-size: .95rem;
+        }
+
+        .featured-img {
+            display: block;
+            margin: 0 auto 2rem auto;
+            max-width: 980px;
+            width: 100%;
+            height: auto;
+        }
+
+        .section-title {
+            text-align: center;
+            letter-spacing: .18em;
+            font-weight: 600;
+            font-size: 1rem;
+            margin-top: .75rem;
+            margin-bottom: .25rem;
+        }
+
+        .section-text {
+            max-width: 980px;
+            margin: 0 auto;
+            color: #6c757d;
+            line-height: 1.75;
+            padding: 0 1rem;
+            text-align: justify;
+        }
+
+        .cta-strip {
+            background: #e8f6e8;
+            border: 1px solid #d5edd5;
+            border-radius: .25rem;
+            max-width: 980px;
+            margin: 1.25rem auto 2rem auto;
+            padding: 1rem;
+            text-align: center;
+        }
+
+        .cta-strip a {
+            font-weight: 600;
+            text-decoration: underline;
+            color: #3a7a3a;
+        }
+
+        footer {
+            border-top: 1px solid #e5e5e5;
+            color: #9aa1a9;
+            font-size: .9rem;
+            padding: 1rem 0 2rem 0;
+            text-align: center;
+            margin-top: 1rem;
+        }
+
+        .dropdown-item i {
+            width: 1rem;
+        }
+
+        .content-wrap {
+            padding-bottom: 1rem;
+        }
+
+        .spacer-xxl {
+            height: .5rem;
+        }
+
+        /* Novo estilo para o bloco de conteúdo sem borda */
+        .content-block {
+            padding: 1.25rem; /* Adiciona padding interno para o texto não tocar as bordas */
+            background-color: #fff; /* Fundo branco para os blocos de conteúdo */
+            border-radius: .25rem; /* Bordas arredondadas, se desejar */
+            box-shadow: 0 .125rem .25rem rgba(0,0,0,.075); /* Sombra sutil para destacar os blocos */
+            height: 100%; /* Garante que os blocos tenham a mesma altura */
+        }
+
+        .content-block h5.text-primary,
+        .content-block h5.text-success {
+            margin-top: 0;
+            margin-bottom: .5rem;
+        }
+
+        .content-block h6.text-muted {
+            margin-top: 0;
+            margin-bottom: 1rem;
+        }
+
+        .content-block p.card-text:last-child {
+            margin-bottom: 0;
+        }
+    </style>
+</head>
+
+<body>
+
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top">
+        <div class="container">
+            <a class="navbar-brand" href="#">DIREITO DESCOMPLICADO</a>
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#topnav"
+                aria-controls="topnav" aria-expanded="false" aria-label="Alternar navegação">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="topnav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link active" href="index.html"><i class="bi bi-house-door me-1"></i>Início</a>
+                    </li>
+
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" id="ramos" role="button" data-bs-toggle="dropdown"
+                            aria-expanded="false">
+                            <i class="bi bi-card-checklist me-1"></i>Ramos do Direito
+                        </a>
+                        <ul class="dropdown-menu dropdown-menu-end" aria-labelledby="ramos">
+                            <li><a class="dropdown-item" href="consumidor.html"><i class="bi bi-asterisk me-1"></i>Consumidor</a></li>
+                            <li><a class="dropdown-item" href="trabalhador.html"><i class="bi bi-asterisk me-1"></i>Trabalho CLT</a>
+                            </li>
+                        </ul>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container mt-5 pt-4">
+
+        <h1 class="h3 mb-4 mt-2">Consumidor</h1>
+
+        <hr class="my-4" />
+
+        <div class="row mb-4">
+            <div class="col-md-4 mb-3">
+                <div class="content-block h-100">
+                    <h5 class="card-title text-primary">Produto Defeituoso (Art. 18)</h5>
+                    <h6 class="card-subtitle mb-2 text-muted">Lei nº 8.078/90 (CDC)</h6>
+                    <p class="card-text">
+                        Os fornecedores de produtos de consumo duráveis ou não duráveis respondem solidariamente
+                        pelos vícios de qualidade ou
+                        quantidade que os tornem impróprios ou inadequados ao consumo a que se destinam ou lhes
+                        diminuam o valor, assim como por
+                        aqueles decorrentes da disparidade, com as indicações constantes do recipiente, da
+                        embalagem, rotulagem ou mensagem
+                        publicitária, respeitadas as variações decorrentes de sua natureza, podendo o consumidor
+                        exigir a substituição das partes
+                        viciadas.
+                    </p>
+                </div>
+            </div>
+
+            <div class="col-md-4 mb-3">
+                <div class="content-block h-100">
+                    <h5 class="card-title text-success">Produto Defeituoso</h5>
+                    <p class="card-text">
+                        Se o seu produto (novo ou usado) tem um defeito, tanto a loja quanto a fábrica são
+                        igualmente responsáveis pela solução.
+                    </p>
+                    <p class="card-text">Se o conserto demorar mais de 30 dias, você pode escolher: produto novo,
+                        dinheiro de volta ou desconto.</p>
+                </div>
+            </div>
+
+            <div class="col-md-4 mb-3">
+                <div class="content-block h-100 d-flex flex-column justify-content-center align-items-center">
+                    <img src="\imagens\CON1.svg" class="img-fluid w-75 my-3" alt="Calendário de 30 dias" />
+                </div>
+            </div>
+        </div>
+        <hr class="my-4" />
+
+        <div class="row mb-4">
+            <div class="col-md-4 mb-3">
+                <div class="content-block h-100">
+                    <h5 class="card-title text-primary">Direito Arrependimento (Art. 49)</h5>
+                    <h6 class="card-subtitle mb-2 text-muted">Lei nº 8.078/90.</h6>
+                    <p class="card-text">
+                        O consumidor pode desistir do contrato, no prazo de 7 dias a contar de sua assinatura ou do
+                        ato de recebimento do produto ou
+                        serviço, sempre que a contratação de fornecimento de produtos e serviços ocorrer fora do
+                        estabelecimento comercial,
+                        especialmente por telefone ou a domicílio.
+                    </p>
+                    <p class="card-text">
+                        Parágrafo único. Se o consumidor exercitar o direito de arrependimento, os valores
+                        eventualmente pagos, a qualquer título,
+                        durante o prazo de reflexão, serão devolvidos, de imediato, monetariamente atualizados.
+                    </p>
+                </div>
+            </div>
+
+            <div class="col-md-4 mb-3">
+                <div class="content-block h-100">
+                    <h5 class="card-title text-success">Desistência em 7 Dias</h5>
+                    <p class="card-text">
+                        Você tem o direito de se arrepender da compra e desistir do contrato em até 7 dias (contados
+                        a partir do recebimento do
+                        produto ou da assinatura do serviço).
+                    </p>
+                    <p class="card-text">
+                        Este direito só vale para compras feitas à distância — ou seja, fora de uma loja física
+                        (pela internet, telefone, ou em
+                        casa/trabalho). Se você comprou o produto diretamente no balcão da loja, esta regra não se
+                        aplica.
+                    </p>
+                    <p class="card-text">
+                        Ao desistir, a loja ou fornecedor deve devolver imediatamente e com correção todos os
+                        valores que você pagou, inclusive frete
+                        ou outras taxas.
+                    </p>
+                </div>
+            </div>
+
+            <div class="col-md-4 mb-3">
+                <div class="content-block h-100 d-flex flex-column justify-content-center align-items-center">
+                    <img src="\imagens\CON2.svg" class="img-fluid w-75 my-3" alt="Calendário de 30 dias" />
+                </div>
+            </div>
+        </div>
+        <hr class="my-4" />
+
+        <div class="row mb-4">
+            <div class="col-md-4 mb-3">
+                <div class="content-block h-100">
+                    <h5 class="card-title text-primary">Publicidade Enganosa (Art. 37)</h5>
+                    <h6 class="card-subtitle mb-2 text-muted">Lei nº 8.078/90.</h6>
+                    <p class="card-text">
+                        É proibida toda publicidade enganosa ou abusiva. É enganosa qualquer modalidade de
+                        informação ou comunicação de caráter
+                        publicitário, inteira ou parcialmente falsa, ou, por qualquer outro modo, mesmo por omissão,
+                        capaz de induzir o consumidor a
+                        erro a respeito da natureza, características, qualidade, quantidade, propriedades, origem,
+                        preço e quaisquer outros dados
+                        sobre produtos e serviços.
+                    </p>
+                </div>
+            </div>
+
+            <div class="col-md-4 mb-3">
+                <div class="content-block h-100">
+                    <h5 class="card-title text-success">Promessa é Dívida</h5>
+                    <p class="card-text">
+                        A lei proíbe qualquer propaganda que seja falsa ou que esconda informações importantes,
+                        fazendo você comprar algo diferente do
+                        prometido.
+                    </p>
+                    <p class="card-text">
+                        Se for enganosa, você tem o direito de exigir que o fornecedor entregue exatamente o que foi
+                        prometido, trocar o produto ou
+                        pedir o dinheiro de volta. O que é prometido, vira contrato!
+                    </p>
+                </div>
+            </div>
+
+            <div class="col-md-4 mb-3">
+                <div class="content-block h-100 d-flex flex-column justify-content-center align-items-center">
+                    <img src="\imagens\CON3.svg" class="img-fluid w-75 my-3"
+                        alt="Sinal de Proibido em um Outdoor" />
+                </div>
+            </div>
+        </div>
+        <hr class="my-4" />
+
+        <div class="row mb-4">
+            <div class="col-md-4 mb-3">
+                <div class="content-block h-100">
+                    <h5 class="card-title text-primary">Cobrança de Dívidas (Art. 42)</h5>
+                    <h6 class="card-subtitle mb-2 text-muted">Lei nº 8.078/90.</h6>
+                    <p class="card-text">
+                        Na cobrança de débitos, o consumidor que não cumpriu o prazo não será exposto a ridículo,
+                        nem será submetido a qualquer tipo
+                        de constrangimento ou ameaça.
+                    </p>
+                    <p class="card-text">
+                        Parágrafo único. O consumidor cobrado em quantia indevida tem direito à repetição do
+                        indébito, por valor igual ao dobro do que
+                        pagou em excesso, acrescido de correção monetária e juros legais, salvo hipótese de engano
+                        justificável.
+                    </p>
+                </div>
+            </div>
+
+            <div class="col-md-4 mb-3">
+                <div class="content-block h-100">
+                    <h5 class="card-title text-success">Cobrança: Qual é o Limite?</h5>
+                    <p class="card-text">
+                        A empresa pode cobrar, mas não pode te expor ao ridículo, ligar para vizinhos/parentes, nem
+                        te constranger. A cobrança deve
+                        ser discreta e respeitosa.
+                    </p>
+                    <p class="card-text">
+                        Se for cobrado um valor indevido e você pagar, a empresa tem que te devolver o dobro do que
+                        foi cobrado a mais (com juros e
+                        correção). É a regra do "dobro do indébito".
+                    </p>
+                </div>
+            </div>
+
+            <div class="col-md-4 mb-3">
+                <div class="content-block h-100 d-flex flex-column justify-content-center align-items-center">
+                    <img src="\imagens\CON4.svg" class="img-fluid w-75 my-3"
+                        alt="Sinal de Proibido com Telefone ou Martelo de Juiz" />
+                </div>
+            </div>
+        </div>
+        <hr class="my-4" />
+
+        <div class="row mb-4">
+            <div class="col-md-4 mb-3">
+                <div class="content-block h-100">
+                    <h5 class="card-title text-primary">Dano por Fato do Produto (Art. 12)</h5>
+                    <h6 class="card-subtitle mb-2 text-muted">Lei nº 8.078/90.</h6>
+                    <p class="card-text">
+                        O fabricante, o produtor, o construtor, nacional ou estrangeiro, e o importador respondem,
+                        independentemente da existência de
+                        culpa, pela reparação dos danos causados aos consumidores por defeitos decorrentes de
+                        projeto, fabricação, construção,
+                        montagem, fórmulas, manipulação, apresentação ou acondicionamento de seus produtos.
+                    </p>
+                </div>
+            </div>
+
+            <div class="col-md-4 mb-3">
+                <div class="content-block h-100">
+                    <h5 class="card-title text-success">Acidente com Produto: Quem Paga?</h5>
+                    <p class="card-text">
+                        Se um produto tiver um defeito que cause um acidente ou dano grave (ex: o celular explode e
+                        te machuca), o fabricante é
+                        diretamente responsável por reparar todos os danos (materiais e morais).
+                    </p>
+                    <p class="card-text">Você não precisa provar que o fabricante agiu com culpa; basta provar o
+                        dano e o defeito.</p>
+                </div>
+            </div>
+
+            <div class="col-md-4 mb-3">
+                <div class="content-block h-100 d-flex flex-column justify-content-center align-items-center">
+                    <img src="\imagens\CON5.svg" class="img-fluid w-75 my-3" alt="Produto com defeito quebrado" />
+                </div>
+            </div>
+        </div>
+        <hr class="my-4" />
+
+        <div class="row mb-4">
+            <div class="col-md-4 mb-3">
+                <div class="content-block h-100">
+                    <h5 class="card-title text-primary">Contratos de Adesão (Art. 54)</h5>
+                    <h6 class="card-subtitle mb-2 text-muted">Lei nº 8.078/90.</h6>
+                    <p class="card-text">
+                        Contrato de adesão é aquele cujas cláusulas tenham sido aprovadas pela autoridade competente
+                        ou estabelecidas unilateralmente
+                        pelo fornecedor, sem que o consumidor possa discutir ou modificar substancialmente seu
+                        conteúdo.
+                    </p>
+                    <p class="card-text">
+                        § 4º As cláusulas que implicarem limitação de direito do consumidor deverão ser redigidas
+                        com destaque, permitindo sua
+                        imediata e fácil compreensão.
+                    </p>
+                </div>
+            </div>
+
+            <div class="col-md-4 mb-3">
+                <div class="content-block h-100">
+                    <h5 class="card-title text-success">Contrato: Destaque nas Regras</h5>
+                    <p class="card-text">
+                        Contratos prontos (de adesão, como de bancos ou telefonia) precisam ter as cláusulas que
+                        limitam seus direitos ou que são mais
+                        importantes em destaque (negrito ou fonte maior).
+                    </p>
+                    <p class="card-text">
+                        Cláusulas em "letras miúdas" ou que você não teve chance de ler/discutir podem ser
+                        contestadas judicialmente, sendo nulas se
+                        colocarem o consumidor em desvantagem exagerada.
+                    </p>
+                </div>
+            </div>
+
+            <div class="col-md-4 mb-3">
+                <div class="content-block h-100 d-flex flex-column justify-content-center align-items-center">
+                    <img src="\imagens\CON6.svg" class="img-fluid w-75 my-3"
+                        alt="Lupa sobre contrato com texto em destaque" />
+                </div>
+            </div>
+        </div>
+        <hr class="my-4" />
+
+        <div class="row mb-4">
+            <div class="col-md-4 mb-3">
+                <div class="content-block h-100">
+                    <h5 class="card-title text-primary">Prazos de Reclamação (Art. 26)</h5>
+                    <h6 class="card-subtitle mb-2 text-muted">Lei nº 8.078/90.</h6>
+                    <p class="card-text">
+                        O direito de reclamar pelos vícios aparentes ou de fácil constatação caduca em: I - trinta
+                        dias, tratando-se de fornecimento
+                        de serviço e de produtos não duráveis; II - noventa dias, tratando-se de fornecimento de
+                        serviço e de produtos duráveis.
+                    </p>
+                    <p class="card-text">
+                        § 3º Tratando-se de vício oculto, o prazo decadencial inicia-se no momento em que ficar
+                        evidenciado o defeito.
+                    </p>
+                </div>
+            </div>
+
+            <div class="col-md-4 mb-3">
+                <div class="content-block h-100">
+                    <h5 class="card-title text-success">Garantia Obrigatória (30 ou 90 dias)</h5>
+                    <p class="card-text">
+                        Você tem um prazo obrigatório por lei (Garantia Legal) para reclamar de qualquer defeito.
+                        Este prazo é de 90 dias para
+                        produtos duráveis (celular, TV, carro) e 30 dias para produtos não duráveis (alimentos,
+                        serviços de baixo uso).
+                    </p>
+                    <p class="card-text">
+                        Se o defeito for "oculto" (só aparece depois de um tempo), o prazo só começa a contar a
+                        partir do dia em que você o descobre.
+                    </p>
+                </div>
+            </div>
+
+            <div class="col-md-4 mb-3">
+                <div class="content-block h-100 d-flex flex-column justify-content-center align-items-center">
+                    <img src="\imagens\CON7.svg" class="img-fluid w-75 my-3" alt="Calendário marcando 90 dias" />
+                </div>
+            </div>
+        </div>
+        <hr class="my-4" />
+
+        <div class="row mb-4">
+            <div class="col-md-4 mb-3">
+                <div class="content-block h-100">
+                    <h5 class="card-title text-primary">Serviços Essenciais (Art. 22)</h5>
+                    <h6 class="card-subtitle mb-2 text-muted">Lei nº 8.078/90.</h6>
+                    <p class="card-text">
+                        Os órgãos públicos, por si ou suas empresas, concessionárias, permissionárias ou sob
+                        qualquer outra forma de empreendimento,
+                        são obrigados a fornecer serviços adequados, eficientes, seguros e, quanto aos essenciais,
+                        contínuos.
+                    </p>
+                </div>
+            </div>
+
+            <div class="col-md-4 mb-3">
+                <div class="content-block h-100">
+                    <h5 class="card-title text-success">Corte de Luz/Água</h5>
+                    <p class="card-text">
+                        Empresas de serviços essenciais (como água, luz e gás) são obrigadas a fornecer serviços de
+                        forma contínua e eficiente.
+                    </p>
+                    <p class="card-text">
+                        A interrupção só pode ocorrer com aviso prévio e em casos específicos, como falta de
+                        pagamento. Mesmo não cumprindo o prazo, o
+                        consumidor não pode ter o serviço cortado de surpresa, nem nos finais de semana ou feriados.
+                    </p>
+                </div>
+            </div>
+
+            <div class="col-md-4 mb-3">
+                <div class="content-block h-100 d-flex flex-column justify-content-center align-items-center">
+                    <img src="\imagens\CON8.svg" class="img-fluid w-75 my-3"
+                        alt="Eletricidade e água com sinal de proibido" />
+                </div>
+            </div>
+        </div>
+        <hr class="my-4" />
+
+        <div class="row mb-4">
+            <div class="col-md-4 mb-3">
+                <div class="content-block h-100">
+                    <h5 class="card-title text-primary">Orçamento Prévio (Art. 40)</h5>
+                    <h6 class="card-subtitle mb-2 text-muted">Lei nº 8.078/90.</h6>
+                    <p class="card-text">
+                        O fornecedor de serviço será obrigado a entregar ao consumidor orçamento prévio
+                        discriminando o valor da mão-de-obra, dos
+                        materiais e equipamentos a serem empregados, as condições de pagamento, bem como as datas de
+                        início e término dos serviços.
+                    </p>
+                </div>
+            </div>
+
+            <div class="col-md-4 mb-3">
+                <div class="content-block h-100">
+                    <h5 class="card-title text-success">Orçamento Detalhado</h5>
+                    <p class="card-text">
+                        Antes de contratar qualquer serviço (mecânico, eletricista, obras, etc.), o prestador é
+                        obrigado a entregar um orçamento
+                        detalhado e por escrito.
+                    </p>
+                    <p class="card-text">
+                        Este documento deve discriminar custos de mão de obra, materiais, condições de pagamento e a
+                        data de entrega do serviço. O
+                        orçamento é válido por 10 dias a partir do recebimento, a não ser que as partes combinem
+                        outro prazo.
+                    </p>
+                </div>
+            </div>
+
+            <div class="col-md-4 mb-3">
+                <div class="content-block h-100 d-flex flex-column justify-content-center align-items-center">
+                    <img src="\imagens\CON9.svg" class="img-fluid w-75 my-3"
+                        alt="Pessoa assinando um documento com caneta" />
+                </div>
+            </div>
+        </div>
+        <hr class="my-4" />
+
+        <div class="row mb-4">
+            <div class="col-md-4 mb-3">
+                <div class="content-block h-100">
+                    <h5 class="card-title text-primary">Proteção Contra Cláusulas Abusivas (Art. 51)</h5>
+                    <h6 class="card-subtitle mb-2 text-muted">Lei nº 8.078/90.</h6>
+                    <p class="card-text">
+                        São nulas de pleno direito, entre outras, as cláusulas contratuais relativas ao
+                        fornecimento de produtos e serviços que:
+                        I - impossibilitem, exonerem ou atenuem a responsabilidade do fornecedor por vícios de
+                        qualquer natureza dos produtos e
+                        serviços ou impliquem renúncia ou disposição de direitos pelo consumidor;
+                        IV - estabeleçam obrigação considerada iníqua, abusiva, que coloque o consumidor em
+                        desvantagem exagerada, ou seja,
+                        incompatível com a boa-fé ou a equidade;
+                    </p>
+                </div>
+            </div>
+
+            <div class="col-md-4 mb-3">
+                <div class="content-block h-100">
+                    <h5 class="card-title text-success">Cláusulas Abusivas são Nulas</h5>
+                    <p class="card-text">
+                        Qualquer regra em um contrato que anule o direito do consumidor de reclamar, que force você a
+                        abrir mão de um direito básico
+                        ou que te coloque em uma desvantagem enorme é considerada **nula** (sem valor) pela lei.
+                    </p>
+                    <p class="card-text">
+                        **Exemplo:** uma cláusula que diz que a loja não se responsabiliza por defeito de fábrica
+                        é considerada abusiva e não tem
+                        validade legal.
+                    </p>
+                </div>
+            </div>
+
+            <div class="col-md-4 mb-3">
+                <div class="content-block h-100 d-flex flex-column justify-content-center align-items-center">
+                    <img src="\imagens\CON10.svg" class="img-fluid w-75 my-3" alt="Sinal de Proibido em um Contrato" />
+                </div>
+            </div>
+        </div>
+        <hr class="my-4" />
+
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>
